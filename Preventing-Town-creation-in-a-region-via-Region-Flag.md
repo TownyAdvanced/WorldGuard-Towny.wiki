@@ -5,3 +5,8 @@ This will give you a list of flags, the `town-creation` flag will be located on 
 ![Screenshot of Flags in region](https://user-images.githubusercontent.com/11075493/71771643-db5a0400-2efb-11ea-871f-320650da9df7.png)
 
 You have two options allow and deny, trivially this corresponds to allowing town creations or not within a region, once the flag is set the effects should take place immediately.
+
+
+
+-----
+If you find that using the flag does not work you might not have the required Towny version installed (0.95.2.5 or newer.)
